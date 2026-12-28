@@ -48,13 +48,12 @@ With a foundation in programming languages (Java, C++, and SQL), web basics (HTM
 
 | # | Assignment / Activity | Status | Documentation |
 | :-: | :--- | :---: | :--- |
-| 01 | PC Assemble (Lab) | Published on LinkedIn | [View Lab 1](./Lab1/README.md) |
-| 02 | NALI 2026 Exhibition | Published on LinkedIn | GitHub archive coming soon |
-| 03 | Assignment 2: Industry Talk 1 (Poster & Reflection) | Complete | [View Report](./Industry-Talk-1/README.md) |
-| 04 | Industry Visit | Upcoming | Coming soon |
-| 05 | Design Thinking (Low-Fidelity Prototype) | Upcoming | Coming soon |
-| 06 | Upcoming Assignment | Upcoming | Coming soon |
-
+| 01 | Assignment 1: AI Video on Visit to NALI 2026 | Updating Video Link | [View Report](./NALI-2026/README.md) |
+| 02 | Assignment 2: Industry Talk 1 (Poster & Reflection) | Complete | [View Report](./Industry-Talk-1/README.md) |
+| 03 | Assignment 3: Industry Talk 3.0 (Academic Report) | Complete | [View Report](./Industry-Talk-3/README.md) |
+| 04 | Assignment 4: Industry Talk 4.0 (Newsletter) | Complete | [View Report](./Industry-Talk-4/README.md) |
+| 05 | Lab 1: PC Disassembly and Assembly | Complete | [View Lab 1](./Lab1/README.md) |
+| 06 | Design Thinking / Industry Visit / Upcoming Assignment | Upcoming | Coming soon |
 ---
 
 ## Connect With Me
