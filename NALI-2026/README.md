@@ -20,7 +20,7 @@
 
 ## Final AI Video & Script
 
-* **Watch the Video:** [[Insert YouTube or public Google Drive link — ensure view access requires no permission](https://drive.google.com/file/d/1JmcQGuL8HBSC5hbEWK7eJHlyJulRFFBi/view?usp=drivesdk)]
+* **Watch the Video:** [[FULL VIDEO](https://drive.google.com/file/d/1JmcQGuL8HBSC5hbEWK7eJHlyJulRFFBi/view?usp=drivesdk)]
 
 
 ---
